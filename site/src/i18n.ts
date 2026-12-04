@@ -6,8 +6,8 @@ const STRINGS = {
     es: "Casos por distrito: Lima Metropolitana, Lima Provincias y Callao",
     en: "Cases by district: Lima Metropolitana, Lima Provincias and Callao",
   },
-  dataTo: { es: "Datos hasta", en: "Data up to" },
-  updated: { es: "actualizado por MINSA", en: "updated by MINSA" },
+  dataTo: { es: "Datos al", en: "Data up to" },
+  updated: { es: "actualizado por el Minsa", en: "updated by MINSA" },
   week: { es: "SE", en: "Week" },
   zone: { es: "Ámbito", en: "Area" },
   all: { es: "Todo (Lima + Callao)", en: "All (Lima + Callao)" },
@@ -17,7 +17,7 @@ const STRINGS = {
   m_casos: { es: "Casos acumulados", en: "Cumulative cases" },
   per100k: { es: "por 100 mil hab.", en: "per 100k pop." },
   kCases: { es: "Casos", en: "Cases" },
-  kVsPrev: { es: "vs. mismo periodo", en: "vs. same period" },
+  kVsPrev: { es: "vs. mismo periodo de", en: "vs. same period in" },
   kLast4: { es: "Últimas 4 SE", en: "Last 4 weeks" },
   kVsPrev4: { es: "vs. 4 SE previas", en: "vs. previous 4 weeks" },
   kDeaths: { es: "Defunciones", en: "Deaths" },
@@ -26,7 +26,7 @@ const STRINGS = {
   kSevere: { es: "con signos de alarma o grave", en: "with warning signs or severe" },
   kEpidemic: { es: "Distritos en zona de epidemia", en: "Districts in epidemic zone" },
   kEpidemicSub: { es: "de {n} con casos esta SE", en: "of {n} with cases this week" },
-  clickHint: { es: "Haga clic en un distrito para ver su detalle.", en: "Click a district to see its details." },
+  clickHint: { es: "Haga clic en un distrito del mapa para ver su detalle.", en: "Click a district to see its details." },
   channelTitle: { es: "Casos por semana vs. canal endémico", en: "Weekly cases vs. endemic channel" },
   channelSub: {
     es: "Por semana de inicio de síntomas, {y}. Canal: cuartiles de {ref}.",
@@ -57,40 +57,45 @@ const STRINGS = {
   colDistrict: { es: "Distrito", en: "District" },
   colProvince: { es: "Provincia", en: "Province" },
   colCases: { es: "Casos {y}", en: "Cases {y}" },
-  colInc: { es: "Incid. ×100k", en: "Incid. ×100k" },
+  colInc: { es: "Incid. x 100 mil", en: "Incid. ×100k" },
   colLast4: { es: "Últ. 4 SE", en: "Last 4 wks" },
   colChange: { es: "Cambio", en: "Change" },
   colDeaths: { es: "Def.", en: "Deaths" },
   colStatus: { es: "Estado SE {w}", en: "Status wk {w}" },
   showAll: { es: "Mostrar los {n} distritos", en: "Show all {n} districts" },
   showLess: { es: "Mostrar menos", en: "Show fewer" },
-  refreshTitle: { es: "Casos añadidos por actualización", en: "Cases added per update" },
+  refreshTitle: { es: "Casos agregados por actualización", en: "Cases added per update" },
   refreshSub: {
-    es: "Cada actualización semanal se guarda; la diferencia muestra cuántos casos nuevos se notificaron y a qué semanas de inicio se asignaron.",
+    es: "Cada corte semanal del Minsa se guarda; la diferencia entre cortes muestra cuántos casos nuevos se notificaron y a qué semanas de inicio de síntomas se asignaron.",
     en: "Every weekly update is saved; the difference shows how many new cases were reported and which onset weeks they were assigned to.",
   },
   refreshEmpty: {
-    es: "Primera captura guardada el {d}. La próxima actualización de MINSA mostrará aquí los casos añadidos.",
+    es: "Primer corte guardado el {d}. Cuando el Minsa publique el siguiente corte, aquí se mostrarán los casos agregados.",
     en: "First snapshot saved on {d}. The next MINSA update will show the added cases here.",
   },
-  added: { es: "añadidos", en: "added" },
+  added: { es: "agregados", en: "added" },
   topDistricts: { es: "Principales distritos", en: "Top districts" },
   methodsTitle: { es: "Métodos y advertencias", en: "Methods and caveats" },
-  viewTable: { es: "Ver datos", en: "View data" },
+  viewTable: { es: "Ver tabla de datos", en: "View data" },
   noData: { es: "Sin casos", en: "No cases" },
   selected: { es: "Seleccionado", en: "Selected" },
   backToArea: { es: "← Volver a {z}", en: "← Back to {z}" },
+  loadError: { es: "No se pudieron cargar los datos: {e}", en: "Could not load data: {e}" },
 } as const;
 
 export type Key = keyof typeof STRINGS;
 
-let lang: Lang = (localStorage.getItem("lang") as Lang) || (navigator.language.startsWith("es") ? "es" : "en");
+// Spanish (Peru) is the default for everyone; English only if the visitor picked it.
+// The key changed from "lang" because older builds saved the browser's language there automatically.
+const LANG_KEY = "dengue-monitor-lang";
+let lang: Lang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "es";
 
 export const getLang = () => lang;
-export function setLang(l: Lang) {
+export const locale = () => (lang === "es" ? "es-PE" : "en-GB");
+export function setLang(l: Lang, persist = true) {
   lang = l;
-  localStorage.setItem("lang", l);
-  document.documentElement.lang = l;
+  if (persist) localStorage.setItem(LANG_KEY, l);
+  document.documentElement.lang = locale();
 }
 
 export function t(key: Key, vars: Record<string, string | number> = {}): string {
@@ -106,6 +111,6 @@ export const pct = (x: number | null) =>
   x === null || !isFinite(x) ? "—" : `${x > 0 ? "+" : ""}${nf(x * 100, 0)} %`;
 
 export const fmtDate = (iso: string) =>
-  new Date(iso + "T12:00:00").toLocaleDateString(lang === "es" ? "es-PE" : "en-GB", {
+  new Date(iso + "T12:00:00").toLocaleDateString(locale(), {
     day: "numeric", month: "short", year: "numeric",
   });

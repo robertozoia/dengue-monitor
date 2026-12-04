@@ -1,7 +1,7 @@
 import "./style.css";
 import { channelChart, compositionChart, weeklyTable, yearsChart } from "./charts";
 import { loadData, TOTAL, ZONES, type Data, type District, type Indicators } from "./data";
-import { fmtDate, getLang, nf, pct, setLang, t, type Lang } from "./i18n";
+import { fmtDate, getLang, locale, nf, pct, setLang, t, type Lang } from "./i18n";
 import { renderMap, type Metric } from "./map";
 
 interface State { zone: string; metric: Metric; selected: string; sort: [string, 1 | -1]; q: string; showAll: boolean }
@@ -216,15 +216,15 @@ function renderMethods() {
   const es = getLang() === "es";
   $("#methods-title").textContent = t("methodsTitle");
   $("#methods").innerHTML = es ? `<ul>
-    <li><b>Fuentes.</b> Años ${m.first_year}–${m.csv_max_year}: datos abiertos de vigilancia epidemiológica de dengue (CDC-MINSA, Plataforma Nacional de Datos Abiertos, licencia ODC-BY). Año ${m.year}: Sala situacional de enfermedades metaxénicas del CDC-MINSA (actualización semanal), incluidas las defunciones, la población y la forma clínica por distrito.</li>
-    <li><b>No hay datos diarios públicos.</b> La unidad más fina publicada es la semana epidemiológica (SE) de inicio de síntomas por distrito. El panel guarda cada actualización y muestra la diferencia entre capturas como serie de notificación.</li>
-    <li><b>Distrito = lugar probable de infección</b>, no necesariamente de residencia.</li>
-    <li><b>Casos confirmados y probables.</b> Los descartados no se incluyen. Las cifras son provisionales y cambian al cerrar investigaciones.</li>
-    <li><b>Retraso de notificación.</b> Las últimas ${m.provisional_weeks} SE siempre aparecen más bajas de lo que serán; se muestran sombreadas como provisionales.</li>
-    <li><b>Canal endémico</b> por cuartiles (Q1, mediana, Q3) de los casos semanales de ${m.endemic_reference_years.join(", ")}. Se excluyen los años epidémicos ${m.epidemic_years_excluded.join(" y ")}. En distritos con pocos casos históricos el canal es casi cero, por lo que cualquier caso cae en zona de epidemia.</li>
-    <li><b>Incidencia</b> por 100 mil habitantes con la población que usa el CDC-MINSA en su sala situacional.</li>
+    <li><b>Fuentes.</b> Años ${m.first_year}–${m.csv_max_year}: datos abiertos de vigilancia epidemiológica de dengue del CDC-Minsa, publicados en la Plataforma Nacional de Datos Abiertos (licencia ODC-BY). Año ${m.year}: Sala situacional de enfermedades metaxénicas del CDC-Minsa, que se actualiza cada semana e incluye las defunciones, la población y la forma clínica por distrito.</li>
+    <li><b>No existen datos diarios públicos.</b> El nivel más detallado que se publica es la semana epidemiológica (SE) de inicio de síntomas por distrito. Este tablero guarda cada corte que publica el Minsa y muestra la diferencia entre cortes como serie de notificación.</li>
+    <li><b>Distrito = lugar probable de infección</b>, que no siempre coincide con el distrito de residencia.</li>
+    <li><b>Casos confirmados y probables.</b> No se incluyen los casos descartados. Las cifras son preliminares y cambian a medida que se cierran las investigaciones.</li>
+    <li><b>Retraso en la notificación.</b> Las últimas ${m.provisional_weeks} SE siempre muestran menos casos de los que tendrán al final; por eso aparecen sombreadas como provisionales.</li>
+    <li><b>Canal endémico</b> por cuartiles (Q1, mediana y Q3) de los casos semanales de ${m.endemic_reference_years.join(", ")}. Se excluyen los años epidémicos ${m.epidemic_years_excluded.join(" y ")}. En los distritos con pocos casos históricos el canal es prácticamente cero, así que un solo caso basta para ubicarlo en zona de epidemia.</li>
+    <li><b>Incidencia</b> por 100 mil habitantes, calculada con la población que utiliza el CDC-Minsa en su sala situacional.</li>
     <li><b>Límites distritales:</b> HDX COD-AB Perú (IGN/INEI, CC BY-IGO), simplificados.</li>
-    <li class="src">Generado ${new Date(m.generated_at).toLocaleString("es-PE")} · Captura de la Sala: ${m.cutoff}${m.csv_last_modified ? ` · Archivo de datos abiertos: ${m.csv_last_modified}` : ""}</li></ul>`
+    <li class="src">Generado el ${new Date(m.generated_at).toLocaleString(locale())} · Fecha de corte de la Sala: ${fmtDate(m.cutoff)}${m.csv_last_modified ? ` · Archivo de datos abiertos: ${m.csv_last_modified}` : ""}</li></ul>`
     : `<ul>
     <li><b>Sources.</b> ${m.first_year}–${m.csv_max_year}: CDC-MINSA dengue surveillance open data (Peru National Open Data Platform, ODC-BY licence). ${m.year}: CDC-MINSA "Sala situacional" for vector-borne diseases (updated weekly), including deaths, population and clinical form by district.</li>
     <li><b>No public daily data exists.</b> The finest published unit is the epidemiological week (SE) of symptom onset per district. The dashboard stores every update and shows the difference between snapshots as a reporting series.</li>
@@ -234,7 +234,7 @@ function renderMethods() {
     <li><b>Endemic channel</b> from quartiles (Q1, median, Q3) of weekly cases in ${m.endemic_reference_years.join(", ")}. The epidemic years ${m.epidemic_years_excluded.join(" and ")} are excluded. Where a district has had few cases historically the channel is near zero, so any case lands in the epidemic zone.</li>
     <li><b>Incidence</b> per 100,000 using the population figures CDC-MINSA uses in its Sala.</li>
     <li><b>District boundaries:</b> HDX COD-AB Peru (IGN/INEI, CC BY-IGO), simplified.</li>
-    <li class="src">Generated ${new Date(m.generated_at).toLocaleString("en-GB")} · Sala snapshot: ${m.cutoff}${m.csv_last_modified ? ` · Open-data file: ${m.csv_last_modified}` : ""}</li></ul>`;
+    <li class="src">Generated ${new Date(m.generated_at).toLocaleString(locale())} · Sala snapshot: ${m.cutoff}${m.csv_last_modified ? ` · Open-data file: ${m.csv_last_modified}` : ""}</li></ul>`;
 }
 
 function renderAll() {
@@ -250,11 +250,11 @@ function renderAll() {
 }
 
 async function init() {
-  setLang(getLang());
+  setLang(getLang(), false);
   try {
     data = await loadData();
   } catch (e) {
-    $("#app").innerHTML = `<div class="error">Could not load data: ${(e as Error).message}</div>`;
+    $("#app").innerHTML = `<div class="error">${t("loadError", { e: (e as Error).message })}</div>`;
     return;
   }
   if (!data.zones.some((z) => z.key === state.zone)) state.zone = TOTAL;
