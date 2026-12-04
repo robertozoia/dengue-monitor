@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10   # cache is on by default (enable-cache: auto)
+      - uses: astral-sh/setup-uv@v10.4.2   # cache is on by default (enable-cache: auto)
 
       - name: Install Python deps and Chromium
         run: |
