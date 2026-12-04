@@ -1,0 +1,44 @@
+# Dengue monitor: dashboard + scheduled data pipeline.
+#
+#   docker compose up -d --build          dashboard on http://localhost:8080, pipeline runs daily
+#   docker compose run --rm pipeline-once one update right now
+#   docker compose logs -f pipeline       watch the scheduled runs
+#
+# Both services bind-mount the repo's data folders, so the dashboard picks up new
+# data as soon as the pipeline writes it, and the files stay in git for committing.
+
+x-pipeline: &pipeline
+  image: dengue-monitor-pipeline
+  environment:
+    UPDATE_INTERVAL_HOURS: "${UPDATE_INTERVAL_HOURS:-24}"
+  volumes:
+    - ./data:/app/data
+    - ./site/public/data:/app/site/public/data
+  shm_size: "1gb"   # Chromium needs more than Docker's 64 MB default
+
+services:
+  web:
+    build:
+      context: .
+      target: web
+    image: dengue-monitor-web
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    volumes:
+      - ./site/public/data:/usr/share/nginx/html/data:ro
+    restart: unless-stopped
+
+  pipeline:
+    <<: *pipeline
+    build:
+      context: .
+      target: pipeline
+    command: ["pipeline-loop"]
+    restart: unless-stopped
+
+  # One-off update, not started by `up`: docker compose run --rm pipeline-once
+  # Uses the image built for `pipeline`.
+  pipeline-once:
+    <<: *pipeline
+    command: ["python", "-m", "pipeline.run"]
+    profiles: ["manual"]

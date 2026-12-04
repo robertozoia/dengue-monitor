@@ -1,0 +1,20 @@
+[project]
+name = "dengue-monitor"
+version = "0.1.0"
+description = "District-level dengue monitoring for Lima Metropolitana, Lima Provincias and Callao (Peru)"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1",
+    "openpyxl>=3.1",
+    "playwright>=1.48",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv]
+package = false

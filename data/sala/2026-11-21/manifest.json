@@ -1,0 +1,309 @@
+{
+ "cutoff": "2026-11-21",
+ "year": 2026,
+ "week": 46,
+ "updated": "2026-11-25",
+ "scraped_at": "2026-12-04T02:16:23+00:00",
+ "source": "https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/",
+ "provinces": [
+  {
+   "departamento": "LIMA",
+   "provincia": "BARRANCA",
+   "districts": [
+    "SUPE PUERTO",
+    "BARRANCA",
+    "SUPE",
+    "PATIVILCA",
+    "PARAMONGA"
+   ],
+   "files": [
+    "LIMA_BARRANCA__tbl06a.xlsx",
+    "LIMA_BARRANCA__tbl06b.xlsx",
+    "LIMA_BARRANCA__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "CAJATAMBO",
+   "districts": [
+    "CAJATAMBO",
+    "COPA",
+    "GORGOR",
+    "HUANCAPON",
+    "MANAS"
+   ],
+   "files": [
+    "LIMA_CAJATAMBO__tbl06a.xlsx",
+    "LIMA_CAJATAMBO__tbl06b.xlsx",
+    "LIMA_CAJATAMBO__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "CAÑETE",
+   "districts": [
+    "SAN VICENTE DE CAÑETE",
+    "MALA",
+    "CHILCA",
+    "LUNAHUANA",
+    "IMPERIAL",
+    "PACARAN",
+    "NUEVO IMPERIAL",
+    "QUILMANA",
+    "SAN LUIS",
+    "ASIA",
+    "SAN ANTONIO",
+    "CALANGO",
+    "ZUÑIGA",
+    "CERRO AZUL",
+    "COAYLLO",
+    "SANTA CRUZ DE FLORES"
+   ],
+   "files": [
+    "LIMA_CAÑETE__tbl06a.xlsx",
+    "LIMA_CAÑETE__tbl06b.xlsx",
+    "LIMA_CAÑETE__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "CANTA",
+   "districts": [
+    "SANTA ROSA DE QUIVES",
+    "CANTA",
+    "ARAHUAY",
+    "HUAMANTANGA",
+    "HUAROS",
+    "LACHAQUI",
+    "SAN BUENAVENTURA"
+   ],
+   "files": [
+    "LIMA_CANTA__tbl06a.xlsx",
+    "LIMA_CANTA__tbl06b.xlsx",
+    "LIMA_CANTA__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "HUARAL",
+   "districts": [
+    "CHANCAY",
+    "HUARAL",
+    "AUCALLAMA",
+    "ATAVILLOS ALTO",
+    "ATAVILLOS BAJO",
+    "IHUARI",
+    "LAMPIAN",
+    "PACARAOS",
+    "SAN MIGUEL DE ACOS",
+    "SANTA CRUZ DE ANDAMARCA",
+    "SUMBILCA",
+    "VEINTISIETE DE NOVIEMBRE"
+   ],
+   "files": [
+    "LIMA_HUARAL__tbl06a.xlsx",
+    "LIMA_HUARAL__tbl06b.xlsx",
+    "LIMA_HUARAL__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "HUAROCHIRI",
+   "districts": [
+    "SAN ANTONIO",
+    "SANTO DOMINGO DE LOS OLLEROS",
+    "SANTA CRUZ DE COCACHACRA",
+    "SANTA EULALIA",
+    "HUAROCHIRI",
+    "RICARDO PALMA",
+    "SAN DAMIAN",
+    "SAN JUAN DE IRIS",
+    "SAN JUAN DE TANTARANCHE",
+    "SAN LORENZO DE QUINTI",
+    "SAN MATEO",
+    "SAN MATEO DE OTAO",
+    "SAN PEDRO DE CASTA",
+    "SAN PEDRO DE HUANCAYRE",
+    "SANGALLAYA",
+    "SANTIAGO DE ANCHUCAYA",
+    "SANTIAGO DE TUNA",
+    "SURCO",
+    "MATUCANA",
+    "ANTIOQUIA",
+    "CALLAHUANCA",
+    "CARAMPOMA",
+    "CHICLA",
+    "CUENCA",
+    "HUACHUPAMPA",
+    "HUANZA",
+    "LAHUAYTAMBO",
+    "LANGA",
+    "LARAOS",
+    "MARIATANA",
+    "SAN ANDRES DE TUPICOCHA",
+    "SAN BARTOLOME"
+   ],
+   "files": [
+    "LIMA_HUAROCHIRI__tbl06a.xlsx",
+    "LIMA_HUAROCHIRI__tbl06b.xlsx",
+    "LIMA_HUAROCHIRI__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "HUAURA",
+   "districts": [
+    "HUAURA",
+    "SANTA MARIA",
+    "HUACHO",
+    "HUALMAY",
+    "VEGUETA",
+    "SAYAN",
+    "AMBAR",
+    "CALETA DE CARQUIN",
+    "CHECRAS",
+    "LEONCIO PRADO",
+    "PACCHO",
+    "SANTA LEONOR"
+   ],
+   "files": [
+    "LIMA_HUAURA__tbl06a.xlsx",
+    "LIMA_HUAURA__tbl06b.xlsx",
+    "LIMA_HUAURA__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "LIMA",
+   "districts": [
+    "SAN JUAN DE LURIGANCHO",
+    "PUENTE PIEDRA",
+    "CARABAYLLO",
+    "COMAS",
+    "ANCON",
+    "SAN JUAN DE MIRAFLORES",
+    "VILLA MARIA DEL TRIUNFO",
+    "SAN MARTIN DE PORRES",
+    "PACHACAMAC",
+    "LOS OLIVOS",
+    "VILLA EL SALVADOR",
+    "ATE",
+    "LIMA",
+    "LURIGANCHO",
+    "LURIN",
+    "INDEPENDENCIA",
+    "CHORRILLOS",
+    "SANTIAGO DE SURCO",
+    "RIMAC",
+    "CHACLACAYO",
+    "EL AGUSTINO",
+    "SANTA ANITA",
+    "SANTA ROSA",
+    "LA VICTORIA",
+    "LA MOLINA",
+    "SAN BORJA",
+    "BREÑA",
+    "SURQUILLO",
+    "PUEBLO LIBRE",
+    "JESUS MARIA",
+    "SAN MIGUEL",
+    "MIRAFLORES",
+    "MAGDALENA DEL MAR",
+    "BARRANCO",
+    "PUCUSANA",
+    "LINCE",
+    "SAN LUIS",
+    "CIENEGUILLA",
+    "SAN ISIDRO",
+    "PUNTA NEGRA",
+    "PUNTA HERMOSA",
+    "SAN BARTOLO",
+    "SANTA MARIA DEL MAR"
+   ],
+   "files": [
+    "LIMA_LIMA__tbl06a.xlsx",
+    "LIMA_LIMA__tbl06b.xlsx",
+    "LIMA_LIMA__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "OYON",
+   "districts": [
+    "PACHANGARA",
+    "OYON",
+    "ANDAJES",
+    "CAUJUL",
+    "COCHAMARCA",
+    "NAVAN"
+   ],
+   "files": [
+    "LIMA_OYON__tbl06a.xlsx",
+    "LIMA_OYON__tbl06b.xlsx",
+    "LIMA_OYON__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "LIMA",
+   "provincia": "YAUYOS",
+   "districts": [
+    "YAUYOS",
+    "ALIS",
+    "AYAUCA",
+    "AYAVIRI",
+    "AZANGARO",
+    "CACRA",
+    "CARANIA",
+    "CATAHUASI",
+    "CHOCOS",
+    "COCHAS",
+    "COLONIA",
+    "HONGOS",
+    "HUAMPARA",
+    "HUANCAYA",
+    "HUANGASCAR",
+    "HUANTAN",
+    "HUAÑEC",
+    "LARAOS",
+    "LINCHA",
+    "MADEAN",
+    "MIRAFLORES",
+    "OMAS",
+    "PUTINZA",
+    "QUINCHES",
+    "QUINOCAY",
+    "SAN JOAQUIN",
+    "SAN PEDRO DE PILAS",
+    "TANTA",
+    "TAURIPAMPA",
+    "TOMAS",
+    "TUPE",
+    "VIÑAC",
+    "VITIS"
+   ],
+   "files": [
+    "LIMA_YAUYOS__tbl06a.xlsx",
+    "LIMA_YAUYOS__tbl06b.xlsx",
+    "LIMA_YAUYOS__tbl06c.xlsx"
+   ]
+  },
+  {
+   "departamento": "CALLAO",
+   "provincia": "CALLAO",
+   "districts": [
+    "VENTANILLA",
+    "CALLAO",
+    "MI PERU",
+    "CARMEN DE LA LEGUA REYNOSO",
+    "BELLAVISTA",
+    "LA PERLA",
+    "LA PUNTA"
+   ],
+   "files": [
+    "CALLAO_CALLAO__tbl06a.xlsx",
+    "CALLAO_CALLAO__tbl06b.xlsx",
+    "CALLAO_CALLAO__tbl06c.xlsx"
+   ]
+  }
+ ]
+}

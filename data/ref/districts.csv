@@ -1,0 +1,179 @@
+ubigeo,distrito,provincia,departamento,zone,key,area_km2,lat,lon
+070101,Callao,Callao,Callao,Callao,CALLAO|CALLAO,48.95,-12.00368,-77.11827
+070102,Bellavista,Callao,Callao,Callao,CALLAO|BELLAVISTA,4.56,-12.06001,-77.11119
+070103,Carmen de la Legua Reynoso,Callao,Callao,Callao,CALLAO|CARMEN DE LA LEGUA REYNOSO,1.92,-12.04247,-77.09088
+070104,La Perla,Callao,Callao,Callao,CALLAO|LA PERLA,3.31,-12.07134,-77.11756
+070105,La Punta,Callao,Callao,Callao,CALLAO|LA PUNTA,0.77,-12.0709,-77.16221
+070106,Ventanilla,Callao,Callao,Callao,CALLAO|VENTANILLA,78.02,-11.8839,-77.12322
+070107,Mi Peru,Callao,Callao,Callao,CALLAO|MI PERU,2.81,-11.85354,-77.12038
+150101,Lima,Lima,Lima,Lima Metropolitana,LIMA|LIMA,21.51,-12.0555,-77.02637
+150102,Ancon,Lima,Lima,Lima Metropolitana,LIMA|ANCON,310.55,-11.69687,-77.09128
+150103,Ate,Lima,Lima,Lima Metropolitana,LIMA|ATE,85.02,-12.03873,-76.89687
+150104,Barranco,Lima,Lima,Lima Metropolitana,LIMA|BARRANCO,2.75,-12.14396,-77.02027
+150105,Breña,Lima,Lima,Lima Metropolitana,LIMA|BRENA,3.21,-12.05933,-77.05005
+150106,Carabayllo,Lima,Lima,Lima Metropolitana,LIMA|CARABAYLLO,312.13,-11.81927,-76.99782
+150107,Chaclacayo,Lima,Lima,Lima Metropolitana,LIMA|CHACLACAYO,42.8,-11.99248,-76.7762
+150108,Chorrillos,Lima,Lima,Lima Metropolitana,LIMA|CHORRILLOS,37.0,-12.19227,-77.00897
+150109,Cieneguilla,Lima,Lima,Lima Metropolitana,LIMA|CIENEGUILLA,224.94,-12.07317,-76.77707
+150110,Comas,Lima,Lima,Lima Metropolitana,LIMA|COMAS,48.86,-11.93286,-77.04067
+150111,El Agustino,Lima,Lima,Lima Metropolitana,LIMA|EL AGUSTINO,13.38,-12.04212,-76.99573
+150112,Independencia,Lima,Lima,Lima Metropolitana,LIMA|INDEPENDENCIA,16.11,-11.98931,-77.04739
+150113,Jesus Maria,Lima,Lima,Lima Metropolitana,LIMA|JESUS MARIA,4.34,-12.07819,-77.04641
+150114,La Molina,Lima,Lima,Lima Metropolitana,LIMA|LA MOLINA,48.73,-12.09018,-76.92234
+150115,La Victoria,Lima,Lima,Lima Metropolitana,LIMA|LA VICTORIA,9.14,-12.07427,-77.01831
+150116,Lince,Lima,Lima,Lima Metropolitana,LIMA|LINCE,2.75,-12.08653,-77.03666
+150117,Los Olivos,Lima,Lima,Lima Metropolitana,LIMA|LOS OLIVOS,18.22,-11.96599,-77.07307
+150118,Lurigancho,Lima,Lima,Lima Metropolitana,LIMA|LURIGANCHO,245.05,-11.94826,-76.76217
+150119,Lurin,Lima,Lima,Lima Metropolitana,LIMA|LURIN,187.6,-12.23805,-76.78386
+150120,Magdalena del Mar,Lima,Lima,Lima Metropolitana,LIMA|MAGDALENA DEL MAR,3.26,-12.09567,-77.06806
+150121,Pueblo Libre,Lima,Lima,Lima Metropolitana,LIMA|PUEBLO LIBRE,4.64,-12.07664,-77.06786
+150122,Miraflores,Lima,Lima,Lima Metropolitana,LIMA|MIRAFLORES,9.15,-12.1215,-77.02591
+150123,Pachacamac,Lima,Lima,Lima Metropolitana,LIMA|PACHACAMAC,185.87,-12.14954,-76.79128
+150124,Pucusana,Lima,Lima,Lima Metropolitana,LIMA|PUCUSANA,29.08,-12.46847,-76.7725
+150125,Puente Piedra,Lima,Lima,Lima Metropolitana,LIMA|PUENTE PIEDRA,50.53,-11.87645,-77.07472
+150126,Punta Hermosa,Lima,Lima,Lima Metropolitana,LIMA|PUNTA HERMOSA,121.94,-12.26176,-76.72892
+150127,Punta Negra,Lima,Lima,Lima Metropolitana,LIMA|PUNTA NEGRA,129.64,-12.29772,-76.69902
+150128,Rimac,Lima,Lima,Lima Metropolitana,LIMA|RIMAC,12.06,-12.0203,-77.03544
+150129,San Bartolo,Lima,Lima,Lima Metropolitana,LIMA|SAN BARTOLO,53.64,-12.36769,-76.7188
+150130,San Borja,Lima,Lima,Lima Metropolitana,LIMA|SAN BORJA,10.36,-12.09645,-76.99568
+150131,San Isidro,Lima,Lima,Lima Metropolitana,LIMA|SAN ISIDRO,9.7,-12.09765,-77.03524
+150132,San Juan de Lurigancho,Lima,Lima,Lima Metropolitana,LIMA|SAN JUAN DE LURIGANCHO,140.4,-11.94875,-76.97791
+150133,San Juan de Miraflores,Lima,Lima,Lima Metropolitana,LIMA|SAN JUAN DE MIRAFLORES,22.22,-12.15523,-76.97257
+150134,San Luis,Lima,Lima,Lima Metropolitana,LIMA|SAN LUIS,3.49,-12.07236,-76.99589
+150135,San Martin de Porres,Lima,Lima,Lima Metropolitana,LIMA|SAN MARTIN DE PORRES,36.32,-11.98804,-77.09824
+150136,San Miguel,Lima,Lima,Lima Metropolitana,LIMA|SAN MIGUEL,9.58,-12.0779,-77.09586
+150137,Santa Anita,Lima,Lima,Lima Metropolitana,LIMA|SANTA ANITA,10.68,-12.04325,-76.96194
+150138,Santa Maria del Mar,Lima,Lima,Lima Metropolitana,LIMA|SANTA MARIA DEL MAR,7.75,-12.40812,-76.76632
+150139,Santa Rosa,Lima,Lima,Lima Metropolitana,LIMA|SANTA ROSA,17.43,-11.80495,-77.16
+150140,Santiago de Surco,Lima,Lima,Lima Metropolitana,LIMA|SANTIAGO DE SURCO,34.7,-12.12489,-76.98174
+150141,Surquillo,Lima,Lima,Lima Metropolitana,LIMA|SURQUILLO,4.63,-12.1142,-77.01047
+150142,Villa El Salvador,Lima,Lima,Lima Metropolitana,LIMA|VILLA EL SALVADOR,33.83,-12.21689,-76.94915
+150143,Villa Maria del Triunfo,Lima,Lima,Lima Metropolitana,LIMA|VILLA MARIA DEL TRIUNFO,66.2,-12.17664,-76.91897
+150201,Barranca,Barranca,Lima,Lima Provincias,BARRANCA|BARRANCA,160.72,-10.72227,-77.7066
+150202,Paramonga,Barranca,Lima,Lima Provincias,BARRANCA|PARAMONGA,413.44,-10.50678,-77.75139
+150203,Pativilca,Barranca,Lima,Lima Provincias,BARRANCA|PATIVILCA,281.85,-10.61878,-77.6515
+150204,Supe,Barranca,Lima,Lima Provincias,BARRANCA|SUPE,519.13,-10.81432,-77.60204
+150205,Supe Puerto,Barranca,Lima,Lima Provincias,BARRANCA|SUPE PUERTO,15.44,-10.7877,-77.73053
+150301,Cajatambo,Cajatambo,Lima,Lima Provincias,CAJATAMBO|CAJATAMBO,552.22,-10.4447,-76.95694
+150302,Copa,Cajatambo,Lima,Lima Provincias,CAJATAMBO|COPA,205.39,-10.37854,-77.05858
+150303,Gorgor,Cajatambo,Lima,Lima Provincias,CAJATAMBO|GORGOR,336.12,-10.62012,-76.98862
+150304,Huancapon,Cajatambo,Lima,Lima Provincias,CAJATAMBO|HUANCAPON,150.1,-10.52423,-77.11292
+150305,Manas,Cajatambo,Lima,Lima Provincias,CAJATAMBO|MANAS,282.69,-10.61432,-77.2233
+150401,Canta,Canta,Lima,Lima Provincias,CANTA|CANTA,134.17,-11.47251,-76.56852
+150402,Arahuay,Canta,Lima,Lima Provincias,CANTA|ARAHUAY,135.27,-11.64998,-76.68285
+150403,Huamantanga,Canta,Lima,Lima Provincias,CANTA|HUAMANTANGA,493.3,-11.55346,-76.81689
+150404,Huaros,Canta,Lima,Lima Provincias,CANTA|HUAROS,327.39,-11.40985,-76.47613
+150405,Lachaqui,Canta,Lima,Lima Provincias,CANTA|LACHAQUI,128.39,-11.55865,-76.59759
+150406,San Buenaventura,Canta,Lima,Lima Provincias,CANTA|SAN BUENAVENTURA,107.57,-11.443,-76.64724
+150407,Santa Rosa de Quives,Canta,Lima,Lima Provincias,CANTA|SANTA ROSA DE QUIVES,409.42,-11.64894,-76.81687
+150501,San Vicente de Cañete,Cañete,Lima,Lima Provincias,CANETE|SAN VICENTE DE CANETE,519.36,-13.19033,-76.2546
+150502,Asia,Cañete,Lima,Lima Provincias,CANETE|ASIA,282.29,-12.80379,-76.48979
+150503,Calango,Cañete,Lima,Lima Provincias,CANETE|CALANGO,526.99,-12.46593,-76.43803
+150504,Cerro Azul,Cañete,Lima,Lima Provincias,CANETE|CERRO AZUL,120.4,-12.9675,-76.46915
+150505,Chilca,Cañete,Lima,Lima Provincias,CANETE|CHILCA,483.25,-12.41914,-76.60386
+150506,Coayllo,Cañete,Lima,Lima Provincias,CANETE|COAYLLO,600.42,-12.6523,-76.42436
+150507,Imperial,Cañete,Lima,Lima Provincias,CANETE|IMPERIAL,52.3,-13.04096,-76.36469
+150508,Lunahuana,Cañete,Lima,Lima Provincias,CANETE|LUNAHUANA,493.64,-13.01249,-76.09937
+150509,Mala,Cañete,Lima,Lima Provincias,CANETE|MALA,130.99,-12.65498,-76.60684
+150510,Nuevo Imperial,Cañete,Lima,Lima Provincias,CANETE|NUEVO IMPERIAL,320.27,-12.94532,-76.25273
+150511,Pacaran,Cañete,Lima,Lima Provincias,CANETE|PACARAN,238.52,-12.89541,-76.08916
+150512,Quilmana,Cañete,Lima,Lima Provincias,CANETE|QUILMANA,449.12,-12.8685,-76.34457
+150513,San Antonio,Cañete,Lima,Lima Provincias,CANETE|SAN ANTONIO,39.35,-12.61611,-76.66806
+150514,San Luis,Cañete,Lima,Lima Provincias,CANETE|SAN LUIS,37.46,-13.04875,-76.42202
+150515,Santa Cruz de Flores,Cañete,Lima,Lima Provincias,CANETE|SANTA CRUZ DE FLORES,94.41,-12.5617,-76.66062
+150516,Zuñiga,Cañete,Lima,Lima Provincias,CANETE|ZUNIGA,129.35,-12.83938,-76.02013
+150601,Huaral,Huaral,Lima,Lima Provincias,HUARAL|HUARAL,645.28,-11.40468,-77.19017
+150602,Atavillos Alto,Huaral,Lima,Lima Provincias,HUARAL|ATAVILLOS ALTO,345.15,-11.27815,-76.61608
+150603,Atavillos Bajo,Huaral,Lima,Lima Provincias,HUARAL|ATAVILLOS BAJO,176.57,-11.34764,-76.7555
+150604,Aucallama,Huaral,Lima,Lima Provincias,HUARAL|AUCALLAMA,719.05,-11.52582,-77.02789
+150605,Chancay,Huaral,Lima,Lima Provincias,HUARAL|CHANCAY,154.67,-11.49981,-77.29995
+150606,Ihuari,Huaral,Lima,Lima Provincias,HUARAL|IHUARI,474.13,-11.21302,-76.97591
+150607,Lampian,Huaral,Lima,Lima Provincias,HUARAL|LAMPIAN,147.95,-11.24242,-76.85435
+150608,Pacaraos,Huaral,Lima,Lima Provincias,HUARAL|PACARAOS,305.69,-11.13985,-76.67641
+150609,San Miguel de Acos,Huaral,Lima,Lima Provincias,HUARAL|SAN MIGUEL DE ACOS,41.59,-11.2941,-76.76496
+150610,Santa Cruz de Andamarca,Huaral,Lima,Lima Provincias,HUARAL|SANTA CRUZ DE ANDAMARCA,216.29,-11.13902,-76.56591
+150611,Sumbilca,Huaral,Lima,Lima Provincias,HUARAL|SUMBILCA,236.85,-11.39382,-76.84988
+150612,Veintisiete de Noviembre,Huaral,Lima,Lima Provincias,HUARAL|VEINTISIETE DE NOVIEMBRE,206.82,-11.15477,-76.774
+150701,Matucana,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|MATUCANA,180.6,-11.8096,-76.39187
+150702,Antioquia,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|ANTIOQUIA,417.54,-12.05756,-76.56112
+150703,Callahuanca,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|CALLAHUANCA,50.53,-11.81476,-76.58077
+150704,Carampoma,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|CARAMPOMA,231.89,-11.62765,-76.3744
+150705,Chicla,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|CHICLA,235.13,-11.67342,-76.24602
+150706,Cuenca,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|CUENCA,67.55,-12.14561,-76.44817
+150707,Huachupampa,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|HUACHUPAMPA,78.81,-11.68826,-76.61078
+150708,Huanza,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|HUANZA,234.13,-11.56275,-76.4333
+150709,Huarochiri,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|HUAROCHIRI,240.47,-12.04714,-76.29191
+150710,Lahuaytambo,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|LAHUAYTAMBO,82.01,-12.09742,-76.39954
+150711,Langa,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|LANGA,76.74,-12.15634,-76.37285
+150712,Laraos,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|LARAOS,117.37,-11.57989,-76.53449
+150713,Mariatana,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|MARIATANA,168.55,-12.26645,-76.3682
+150714,Ricardo Palma,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|RICARDO PALMA,35.17,-11.93909,-76.62225
+150715,San Andres de Tupicocha,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN ANDRES DE TUPICOCHA,96.53,-11.98654,-76.45646
+150716,San Antonio,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN ANTONIO,570.26,-11.80645,-76.78741
+150717,San Bartolome,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN BARTOLOME,42.68,-11.91587,-76.49904
+150718,San Damian,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN DAMIAN,333.57,-11.96049,-76.32886
+150719,San Juan de Iris,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN JUAN DE IRIS,128.4,-11.72528,-76.46819
+150720,San Juan de Tantaranche,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN JUAN DE TANTARANCHE,138.91,-12.00986,-76.13093
+150721,San Lorenzo de Quinti,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN LORENZO DE QUINTI,450.14,-12.10732,-76.11895
+150722,San Mateo,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN MATEO,416.82,-11.80205,-76.23926
+150723,San Mateo de Otao,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN MATEO DE OTAO,134.53,-11.83643,-76.52224
+150724,San Pedro de Casta,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN PEDRO DE CASTA,82.39,-11.77406,-76.5553
+150725,San Pedro de Huancayre,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SAN PEDRO DE HUANCAYRE,39.41,-12.09366,-76.20281
+150726,Sangallaya,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANGALLAYA,92.62,-12.21873,-76.26851
+150727,Santa Cruz de Cocachacra,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANTA CRUZ DE COCACHACRA,33.29,-11.92713,-76.56033
+150728,Santa Eulalia,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANTA EULALIA,116.69,-11.84407,-76.65479
+150729,Santiago de Anchucaya,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANTIAGO DE ANCHUCAYA,94.82,-12.04102,-76.20068
+150730,Santiago de Tuna,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANTIAGO DE TUNA,62.86,-11.97894,-76.53113
+150731,Santo Domingo de los Olleros,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SANTO DOMINGO DE LOS OLLEROS,577.83,-12.26854,-76.53341
+150732,Surco,Huarochiri,Lima,Lima Provincias,HUAROCHIRI|SURCO,106.85,-11.86782,-76.45766
+150801,Huacho,Huaura,Lima,Lima Provincias,HUAURA|HUACHO,711.13,-11.27328,-77.52097
+150802,Ambar,Huaura,Lima,Lima Provincias,HUAURA|AMBAR,941.39,-10.78726,-77.30471
+150803,Caleta de Carquin,Huaura,Lima,Lima Provincias,HUAURA|CALETA DE CARQUIN,3.29,-11.08811,-77.61949
+150804,Checras,Huaura,Lima,Lima Provincias,HUAURA|CHECRAS,166.91,-10.93286,-76.83254
+150805,Hualmay,Huaura,Lima,Lima Provincias,HUAURA|HUALMAY,6.05,-11.09149,-77.6043
+150806,Huaura,Huaura,Lima,Lima Provincias,HUAURA|HUAURA,481.29,-10.994,-77.43743
+150807,Leoncio Prado,Huaura,Lima,Lima Provincias,HUAURA|LEONCIO PRADO,294.75,-11.05777,-76.91838
+150808,Paccho,Huaura,Lima,Lima Provincias,HUAURA|PACCHO,237.47,-10.96047,-76.95588
+150809,Santa Leonor,Huaura,Lima,Lima Provincias,HUAURA|SANTA LEONOR,374.6,-10.95545,-76.67327
+150810,Santa Maria,Huaura,Lima,Lima Provincias,HUAURA|SANTA MARIA,135.45,-11.11759,-77.41951
+150811,Sayan,Huaura,Lima,Lima Provincias,HUAURA|SAYAN,1313.53,-11.1332,-77.21879
+150812,Vegueta,Huaura,Lima,Lima Provincias,HUAURA|VEGUETA,257.66,-10.96046,-77.59419
+150901,Oyon,Oyon,Lima,Lima Provincias,OYON|OYON,876.7,-10.65408,-76.76828
+150902,Andajes,Oyon,Lima,Lima Provincias,OYON|ANDAJES,152.97,-10.76438,-76.9317
+150903,Caujul,Oyon,Lima,Lima Provincias,OYON|CAUJUL,104.41,-10.77811,-77.0001
+150904,Cochamarca,Oyon,Lima,Lima Provincias,OYON|COCHAMARCA,258.46,-10.88182,-77.1398
+150905,Navan,Oyon,Lima,Lima Provincias,OYON|NAVAN,230.63,-10.86218,-77.0398
+150906,Pachangara,Oyon,Lima,Lima Provincias,OYON|PACHANGARA,255.13,-10.83642,-76.81296
+151001,Yauyos,Yauyos,Lima,Lima Provincias,YAUYOS|YAUYOS,332.41,-12.4824,-75.97061
+151002,Alis,Yauyos,Lima,Lima Provincias,YAUYOS|ALIS,140.74,-12.2889,-75.66276
+151003,Allauca,Yauyos,Lima,Lima Provincias,YAUYOS|ALLAUCA,517.96,-12.63448,-76.03627
+151004,Ayaviri,Yauyos,Lima,Lima Provincias,YAUYOS|AYAVIRI,244.85,-12.36233,-76.06123
+151005,Azangaro,Yauyos,Lima,Lima Provincias,YAUYOS|AZANGARO,77.45,-13.01059,-75.82495
+151006,Cacra,Yauyos,Lima,Lima Provincias,YAUYOS|CACRA,209.92,-12.76304,-75.73312
+151007,Carania,Yauyos,Lima,Lima Provincias,YAUYOS|CARANIA,122.08,-12.36856,-75.87589
+151008,Catahuasi,Yauyos,Lima,Lima Provincias,YAUYOS|CATAHUASI,118.3,-12.74036,-75.92063
+151009,Chocos,Yauyos,Lima,Lima Provincias,YAUYOS|CHOCOS,212.27,-12.92727,-75.91433
+151010,Cochas,Yauyos,Lima,Lima Provincias,YAUYOS|COCHAS,38.1,-12.2846,-76.19459
+151011,Colonia,Yauyos,Lima,Lima Provincias,YAUYOS|COLONIA,346.46,-12.57527,-75.85625
+151012,Hongos,Yauyos,Lima,Lima Provincias,YAUYOS|HONGOS,121.06,-12.76117,-75.66583
+151013,Huampara,Yauyos,Lima,Lima Provincias,YAUYOS|HUAMPARA,54.04,-12.35766,-76.18514
+151014,Huancaya,Yauyos,Lima,Lima Provincias,YAUYOS|HUANCAYA,277.94,-12.10188,-75.82041
+151015,Huangascar,Yauyos,Lima,Lima Provincias,YAUYOS|HUANGASCAR,50.06,-12.93526,-75.82037
+151016,Huantan,Yauyos,Lima,Lima Provincias,YAUYOS|HUANTAN,513.31,-12.51397,-75.70561
+151017,Huañec,Yauyos,Lima,Lima Provincias,YAUYOS|HUANEC,42.34,-12.26788,-76.06028
+151018,Laraos,Yauyos,Lima,Lima Provincias,YAUYOS|LARAOS,409.6,-12.40639,-75.67179
+151019,Lincha,Yauyos,Lima,Lima Provincias,YAUYOS|LINCHA,218.35,-12.8011,-75.60375
+151020,Madean,Yauyos,Lima,Lima Provincias,YAUYOS|MADEAN,208.66,-12.95345,-75.70511
+151021,Miraflores,Yauyos,Lima,Lima Provincias,YAUYOS|MIRAFLORES,201.93,-12.21572,-75.89301
+151022,Omas,Yauyos,Lima,Lima Provincias,YAUYOS|OMAS,294.51,-12.48591,-76.28295
+151023,Putinza,Yauyos,Lima,Lima Provincias,YAUYOS|PUTINZA,71.39,-12.66266,-75.91128
+151024,Quinches,Yauyos,Lima,Lima Provincias,YAUYOS|QUINCHES,114.75,-12.3066,-76.15108
+151025,Quinocay,Yauyos,Lima,Lima Provincias,YAUYOS|QUINOCAY,157.46,-12.34071,-76.28018
+151026,San Joaquin,Yauyos,Lima,Lima Provincias,YAUYOS|SAN JOAQUIN,75.78,-12.24447,-76.11182
+151027,San Pedro de Pilas,Yauyos,Lima,Lima Provincias,YAUYOS|SAN PEDRO DE PILAS,100.37,-12.49735,-76.19078
+151028,Tanta,Yauyos,Lima,Lima Provincias,YAUYOS|TANTA,346.0,-12.12398,-76.01223
+151029,Tauripampa,Yauyos,Lima,Lima Provincias,YAUYOS|TAURIPAMPA,530.56,-12.68884,-76.18383
+151030,Tomas,Yauyos,Lima,Lima Provincias,YAUYOS|TOMAS,291.59,-12.16518,-75.70697
+151031,Tupe,Yauyos,Lima,Lima Provincias,YAUYOS|TUPE,290.32,-12.68124,-75.75774
+151032,Viñac,Yauyos,Lima,Lima Provincias,YAUYOS|VINAC,157.0,-12.89509,-75.75624
+151033,Vitis,Yauyos,Lima,Lima Provincias,YAUYOS|VITIS,104.53,-12.16573,-75.85469

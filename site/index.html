@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monitor de dengue · Lima y Callao</title>
+    <meta name="description" content="Casos de dengue por distrito en Lima Metropolitana, Lima Provincias y Callao." />
+  </head>
+  <body>
+    <div class="wrap" id="app">
+      <header class="top">
+        <div><h1 id="title"></h1><div class="sub" id="subtitle"></div></div>
+        <div class="asof" id="asof"></div>
+      </header>
+      <div class="filters" id="filters"></div>
+      <section class="kpis" id="kpis"></section>
+      <section class="grid2">
+        <div class="card">
+          <h2 id="map-title"></h2>
+          <div class="csub" id="map-sub"></div>
+          <div id="map"></div>
+          <div class="legend" id="legend"></div>
+          <div class="hint" id="map-hint"></div>
+        </div>
+        <div class="card" id="panel"></div>
+      </section>
+      <section class="card" style="margin-bottom:16px">
+        <div class="table-tools"><h2 id="table-title"></h2><input id="search" type="search" /></div>
+        <div id="table"></div>
+      </section>
+      <section class="card" style="margin-bottom:16px">
+        <h2 id="refresh-title"></h2>
+        <div class="csub" id="refresh-sub"></div>
+        <div id="refresh"></div>
+      </section>
+      <section class="card methods">
+        <h2 id="methods-title"></h2>
+        <div id="methods"></div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

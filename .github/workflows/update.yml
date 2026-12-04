@@ -1,0 +1,91 @@
+name: Update data and deploy
+
+on:
+  schedule:
+    # 13:00 UTC = 08:00 Lima, daily. MINSA updates the Sala weekly (usually
+    # Tue–Wed); daily runs pick it up promptly and are no-ops otherwise.
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-download and re-scrape even if unchanged"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/**", "pipeline/**", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install Python deps and Chromium
+        run: |
+          uv sync --group dev
+          uv run playwright install --with-deps chromium
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Run pipeline
+        id: pipeline
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: uv run python -m pipeline.run ${{ inputs.force && '--force' || '' }}
+
+      - name: Build site data from committed sources
+        if: github.event_name == 'push'
+        run: uv run python -m pipeline.build
+
+      - name: Commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/public/data
+          if git diff --cached --quiet; then echo "no data changes"; else
+            git commit -m "data: update $(date -u +%F)" && git push; fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build site
+        working-directory: site
+        run: npm ci && npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+      - name: Flag failed source
+        if: steps.pipeline.outcome == 'failure'
+        run: echo "::warning::A data source failed; the site was rebuilt from the previous data. See the 'Run pipeline' step."
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/cache/
+site/node_modules/
+site/dist/
+.DS_Store
+.claude/
